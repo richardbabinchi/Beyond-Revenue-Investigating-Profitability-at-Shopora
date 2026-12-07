@@ -96,3 +96,27 @@ Premium customers generated the highest estimated contribution per purchasing cu
 **5. Strengthen returns reporting**
 
 Missing return statuses limit the reliability of refund and profitability analysis. Shopora should reconcile order records with refund transactions and warehouse returns to improve reporting accuracy.
+
+
+
+## Project Files
+
+Explore the completed analysis:
+
+- [Power BI Dashboard (.pbix)](capstone%20pro.pbix)
+- [Power BI Report (.pdf)](capstone%20pro.pdf)
+- [Business Analysis Presentation (.pptx)](Shopora_Capstone_Project.pptx)
+
+## Project Conclusion
+
+This project helped me investigate why strong sales do not always translate into healthy margins.
+
+Using Power BI, I traced declining profitability to areas requiring closer attention, including product costs, discounting and returns. I also examined customer segments and delivery performance to understand where Shopora could improve its operations.
+
+One of the most important parts of the project was validating the calculations. I identified a shipping-cost allocation issue that distorted category profitability and corrected it before finalising the analysis.
+
+The project strengthened my practical experience in data cleaning, relational modelling, DAX and business reporting. It also reinforced the importance of checking assumptions before making recommendations.
+
+## Tools and Technologies
+
+**Power BI | Power Query | DAX | Excel | Data Modelling | Data Visualisation**
