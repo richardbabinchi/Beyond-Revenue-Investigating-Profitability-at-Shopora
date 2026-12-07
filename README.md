@@ -71,3 +71,28 @@ Created measures to analyse:
 Developed interactive Power BI dashboards to investigate revenue trends, product profitability, returns, delivery performance and customer behaviour.
 
 I validated financial calculations, investigated discrepancies in shipping cost allocation and documented assumptions that could affect the results.
+
+
+## Business Recommendations
+
+Based on my analysis, I identified five areas Shopora should prioritise:
+
+**1. Review loss-making products**
+
+The Laptops subcategory recorded an estimated loss of 39.7K. I recommend investigating SKU-1009's selling price, supplier costs, discounts and returns before deciding whether to reprice or discontinue it.
+
+**2. Reassess discounting**
+
+Revenue declined by 9.45% in 2025, while estimated contribution fell more sharply. Shopora should compare discounted and non-discounted sales to understand whether promotions generate sufficient additional value.
+
+**3. Improve delivery reliability**
+
+Only 60.47% of assessed deliveries arrived on time. Management should investigate delays by region and review courier performance to identify opportunities for improvement.
+
+**4. Focus on profitable customer retention**
+
+Premium customers generated the highest estimated contribution per purchasing customer. Shopora should investigate which purchasing behaviours distinguish this segment and whether similar customers can be retained profitably.
+
+**5. Strengthen returns reporting**
+
+Missing return statuses limit the reliability of refund and profitability analysis. Shopora should reconcile order records with refund transactions and warehouse returns to improve reporting accuracy.
