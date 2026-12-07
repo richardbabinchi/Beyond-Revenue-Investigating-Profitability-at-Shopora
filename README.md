@@ -102,42 +102,6 @@ Created measures to analyse:
 - 30-Day Subsequent Purchase Rate
 - Customer Segment and Product Performance.
   
-### DAX Measures and Calculation Logic
-
-**Net Revenue**
-
-```dax
-Net Revenue =
-    [Sales After Discount] - [Refund Amount]
-```
-
-I used this measure to analyse revenue after accounting for discounts and refunds, rather than relying solely on gross sales.
-
-**Estimated Profit**
-
-```dax
-Estimated Profit =
-    [Net Revenue] -
-    [COGS] -
-    [Allocated Shipping Cost]
-```
-
-I developed this measure to estimate the contribution remaining after product costs and allocated shipping expenses.
-
-This calculation supported comparisons across product categories, customer segments and reporting periods.
-
-**Calculation Validation**
-
-The financial measures require checks to ensure that:
-
-- Discounts and refunds are not deducted twice.
-- COGS is calculated consistently across order items.
-- Shipping costs are allocated without duplication.
-- Product-level calculations reconcile with overall totals.
-- The resulting contribution is not misrepresented as audited net profit.
-
-**Important:** Estimated Profit is a contribution measure based on the costs included in the model. It should not be interpreted as full accounting net profit.
-
 
 ### Selected DAX Measures
 
