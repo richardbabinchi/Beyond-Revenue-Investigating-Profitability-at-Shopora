@@ -1,6 +1,30 @@
 # Beyond Revenue: Investigating Profitability at Shopora
 Shopora was generating sales, but its margins were under pressure. I used Power BI to examine two years of orders, discounts, returns and customer data. The analysis revealed falling revenue, loss-making products and delivery gaps, informing recommendations on pricing, product costs and operations.
 
+## Project at a Glance
+
+| Metric | Finding |
+|---|---|
+| Analysis period | 2024–2025 |
+| Net revenue change in 2025 | -9.45% |
+| Estimated contribution margin | 13.43% |
+| On-time delivery rate | 60.47% |
+| Largest loss-making subcategory | Laptops |
+
+**Business focus:** Understanding why revenue and profitability declined, identifying loss-making products, and recommending areas for operational improvement.
+
+### Quick Navigation
+
+- [Executive Dashboard](#executive-dashboard)
+- [Key Findings](#key-findings)
+- [Data Cleaning and Modelling](#data-cleaning-and-analytical-approach)
+- [DAX Calculations](#selected-dax-measures)
+- [Business Recommendations](#business-recommendations)
+- [Download Project Files](#project-files)
+
+---
+
+
 ## Executive Dashboard
 ![Shopora Executive Dashboard](Shopora_Portfolio_Executive_Dashboard_Fixed%20%282%29.png)
 
