@@ -57,6 +57,17 @@ I started by reviewing the raw Shopora dataset to identify issues that could aff
 - Built relationships between Customers, Orders, Order_Items and Products.
 - Created a Calendar table for monthly and yearly comparisons.
 - Checked table relationships to ensure calculations responded correctly to report filters.
+  
+### Shopora Data Model
+
+I structured the data around five reporting tables: Customers, Orders, Order_Items, Products and Calendar.
+
+This logical model illustrates how customer and product information connects to transactions, supporting revenue, profitability, delivery and customer behaviour analysis.
+
+![Shopora Logical Data Model](shopora-logical-data-model.svg)
+
+*Simplified relationship diagram. Actual relationship cardinality and filter direction should be verified in Power BI Desktop.*
+
 
 ### 3. DAX and KPI Development
 Created measures to analyse:
