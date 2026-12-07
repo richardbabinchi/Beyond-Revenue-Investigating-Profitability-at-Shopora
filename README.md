@@ -2,7 +2,6 @@
 Shopora was generating sales, but its margins were under pressure. I used Power BI to examine two years of orders, discounts, returns and customer data. The analysis revealed falling revenue, loss-making products and delivery gaps, informing recommendations on pricing, product costs and operations.
 
 ## Executive Dashboard
-
 ![Shopora Executive Dashboard](Shopora_Portfolio_Executive_Dashboard_Fixed%20%282%29.png)
 
 
@@ -19,19 +18,16 @@ Net revenue fell in 2025 compared with 2024, while estimated contribution declin
 
 ### 2. Laptops were a major source of losses
 The Laptops subcategory recorded an estimated negative contribution of 39.7K, making product pricing, costs and returns priorities for investigation.
-
 ![Loss-making subcategories](shopora-loss-making-subcategories.png)
 
 
 ### 3. Delivery performance needed attention
 Only 60.47% of assessed deliveries arrived on time. This identified an opportunity to investigate regional delivery delays and improve service reliability.
-
 ![Delivery performance and subsequent purchasing](shopora-delivery-and-repeat-purchase.png)
 
 
 ### 4. Premium customers contributed the most
 Premium customers generated the highest estimated contribution per purchasing customer, at 105.16, compared with 23.63 for New and 16.66 for Returning customers.
-
 ![Customer segment performance](shopora-customer-segment-performance.png)
 
 
