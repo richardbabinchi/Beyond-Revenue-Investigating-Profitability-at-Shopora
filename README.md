@@ -34,3 +34,35 @@ Premium customers generated the highest estimated contribution per purchasing cu
 - Excel: Source dataset and data validation
 
 > **Methodology note:** Contribution figures are estimates based on the available cost and return data. The source transaction currency was not confirmed; Power BI uses GBP formatting for display.
+
+
+## Data Cleaning and Analytical Approach
+
+I started by reviewing the raw Shopora dataset to identify issues that could affect the accuracy of the analysis.
+
+### 1. Data Cleaning | Power Query
+- Checked and removed confirmed duplicate records.
+- Standardised inconsistent customer segments and regional labels.
+- Cleaned payment method variations, including PayPal, Card and Bank Transfer.
+- Checked missing values and corrected data types.
+- Flagged invalid delivery dates and incomplete return information.
+- Investigated conflicting customer records before finalising the data.
+
+### 2. Data Modelling | Power BI
+- Built relationships between Customers, Orders, Order_Items and Products.
+- Created a Calendar table for monthly and yearly comparisons.
+- Checked table relationships to ensure calculations responded correctly to report filters.
+
+### 3. DAX and KPI Development
+Created measures to analyse:
+- Net Revenue and Estimated Contribution
+- Discounts, Refunds and Product Costs
+- Contribution Margin
+- On-Time Delivery Rate
+- 30-Day Subsequent Purchase Rate
+- Customer Segment and Product Performance
+
+### 4. Analysis and Visualisation
+Developed interactive Power BI dashboards to investigate revenue trends, product profitability, returns, delivery performance and customer behaviour.
+
+I validated financial calculations, investigated discrepancies in shipping cost allocation and documented assumptions that could affect the results.
