@@ -115,6 +115,60 @@ The financial measures require checks to ensure that:
 **Important:** Estimated Profit is a contribution measure based on the costs included in the model. It should not be interpreted as full accounting net profit.
 
 
+### Selected DAX Measures
+
+The report uses DAX measures to calculate revenue, product costs, estimated contribution and shipping expenses.
+
+#### 1. Net Revenue
+
+```dax
+Net Revenue =
+    [Sales After Discount] - [Refund Amount]
+```
+
+This measure calculates sales revenue remaining after discounts and refunds, supporting comparisons across reporting periods, products and customer segments.
+
+#### 2. Cost of Goods Sold (COGS)
+
+```dax
+COGS =
+CALCULATE(
+    SUMX(
+        FILTER(
+            Order_Items,
+            Order_Items[Returned] = "No"
+        ),
+        Order_Items[Quantity] *
+        RELATED(Products[Unit_Cost])
+    ),
+    Orders[Order_Status] = "Delivered"
+)
+```
+
+I used SUMX to calculate item-level costs, RELATED to retrieve product unit costs, and CALCULATE to restrict the measure to delivered orders. Returned items are excluded from this cost calculation.
+
+#### 3. Estimated Profit
+
+```dax
+Estimated Profit =
+    [Net Revenue] -
+    [COGS] -
+    [Allocated Shipping Cost]
+```
+
+This measure estimates the contribution remaining after product costs and allocated shipping expenses.
+
+#### 4. Shipping Cost Allocation
+
+I developed an allocation measure that distributes each delivered order's shipping cost across its order items, using their proportion of discounted sales.
+
+The calculation uses SUMX, FILTER, ALL, RELATED, variables and DIVIDE. For orders with zero discounted sales, it falls back to an equal allocation across order lines.
+
+This approach enables shipping costs to be included in product-level profitability analysis without assigning the full order shipping charge to every item.
+
+**Calculation scope:** Estimated Profit is a model-based contribution measure, not audited accounting net profit. The calculations reflect the available transaction data and the model's treatment of returns, delivery status and shipping.
+
+
 ### 4. Analysis and Visualisation
 Developed interactive Power BI dashboards to investigate revenue trends, product profitability, returns, delivery performance and customer behaviour.
 
